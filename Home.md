@@ -4,7 +4,7 @@ Closures are not supported in all programming languages, but they are in Javascr
 It seems to understand them, it is necessary to look at three facts about closures.
 
 This is the first one and the others can be found here:
-* Fact Two (STILL IN WORK!)
+* [Fact Two](https://github.com/Incrementis/Javascript-closures-fact-two-)
 * Fact Three (STILL IN WORK!) 
 
 Fact one says that a variable which is defined outside a current function can be refered and ultimately used. For example
